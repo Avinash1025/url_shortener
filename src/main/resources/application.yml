@@ -1,0 +1,13 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: url-shortener
+  data:
+    mongodb:
+      uri: mongodb://127.0.0.1:27017/url_shortener_db
+      auto-index-creation: true
+
+app:
+  base-url: http://localhost:8080/
